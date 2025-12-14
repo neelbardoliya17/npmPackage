@@ -1,0 +1,15 @@
+{
+  "name": "neel-bardoliya",
+  "version": "1.0.0",
+  "description": "A CLI resume for Neel Bardoliya",
+  "main": "index.js",
+  "type": "module",
+  "bin": {
+    "neel-bardoliya": "index.js"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "Neel Bardoliya",
+  "license": "ISC"
+}

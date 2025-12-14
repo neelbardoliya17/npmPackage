@@ -1,0 +1,78 @@
+Neel Bardoliya
+
+Surat, Gujarat
+
+Mobile Number: (+91) 8980454075
+Email: neelbardoliya4@gmail.com
+LinkedIn: https://www.linkedin.com/in/neel-bardoliya-327257211/
+
+Technical Skills
+
+Languages: C++, JavaScript, Java, SQL
+Frameworks/Libraries: Node JS, Express JS
+Tools & Technologies: Git, Postman, GraphQL, Docker, Redis, MongoDB, PostgreSQL, ClickHouse
+
+ Education
+
+Dhirubhai Ambani Institute of Information and Communication Technology July 2023 – May 2025
+
+Master of Science in Information Technology — CPI: 8.32 Gandhinagar, Gujarat
+
+Bhagwan Mahavir University July. 2020 – May. 2023
+
+Bachelor of Science in Information Technology — CPI: 9.26 Surat, Gujarat
+
+Experience
+
+Eclat Engineering Pvt Ltd July 2025– Present
+
+SDE 1 (Backend) Ahmedabad, Gujarat
+
+- Optimized GraphQL API architecture and Prisma schema to support override-based search customization,
+    improving query accuracy and reducing custom filtering effort by 30% across MyLOFT.
+- Developed a production-ready Bulk Image Processing Service using Node.js, BullMQ, Redis, and MySQL,
+    reducing image ingestion time by 40% and cutting manual processing workload.
+- Implemented multi-level IP-based Access Control adopted by 200+ institutes, reducing unauthorized access
+    events by 35% and strengthening platform-wide compliance policies.
+- Engineered and optimized large-scale Bulk Content Item ingestion workflows, reducing processing latency by
+    45% and increasing throughput to 1 lakh+ items per minute.
+- Improved system reliability by refining deployment processes and reducing release rollback incidents by 20%,
+    enabling faster and more predictable deployment cycles.
+
+Eclat Engineering Pvt Ltd Jan 2025– June 2025
+
+Software Engineer Intern (Backend) Ahmedabad, Gujarat
+
+- Built scalable GraphQL APIs and integrated AWS S3 Signed URL workflows, reducing file import friction and
+    improving content ingestion efficiency across MyLOFT.
+- Designed and implemented master-level and institute-level Cron pipelines using Node.js, BullMQ, Redis, and
+    MySQL, reducing content processing time from hours to minutes.
+- Improved backend service reliability by debugging production issues, optimizing slow queries, and refining schema
+    structures for better scalability.
+
+ICED Infotech August 2022– March 2023
+
+Software Engineer Intern Surat, Gujarat
+
+- Built a production-ready admin panel using PHP and JavaScript, reducing client content-update time by 50%
+    through streamlined content management workflows.
+- Developed a customizable website-creation platform with product/category management and domain/hosting
+    integration, enabling users to launch personalized websites without technical support.
+- Implemented secure server-side logic in PHP to ensure safe data handling and improve website performance across
+    client deployments.
+
+Projects
+
+IntelliSaaS| React JS, Node JS, MongoDB, Express JS July 2024
+
+- Built IntelliSaaS, a full-stack SaaS platform using React, Node.js, and MongoDB, enabling users to generate
+    AI-powered content with improved efficiency.
+- Implemented a subscription and credit-based usage management system, allowing users to track credits, upgrade
+    plans, and manage content generation cost-effectively.
+- Architected secure and scalable processing workflows, ensuring reliable high-volume AI content generation for end
+    users.
+
+Achievements
+
+- Solved 400+ Leetcode Problems.( ID: neelbardoliya17 )
+- 1st Rank at state level Science-Maths Exhibition (2019-2020).
